@@ -185,7 +185,7 @@ VALUES
 (21,720.00,'Card','2025-09-25 16:15:00'),
 (22,420.00,'UPI','2025-09-24 11:40:00');
 select * from Payments;
-/* still not executed ----
+ 
 ---------- views ------
 ------ trip details ----
 CREATE VIEW View_TripDetails AS
@@ -230,6 +230,6 @@ JOIN Trips t ON p.trip_id = t.trip_id
 JOIN Riders r ON t.rider_id = r.rider_id
 GROUP BY r.rider_id, r.name
 ORDER BY total_spent DESC;
------- */
+
 
 
